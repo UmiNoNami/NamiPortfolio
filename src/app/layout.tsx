@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import "./globals.css";
 import HomeWorld from "@/components/glass/HomeWorld";
@@ -40,6 +40,16 @@ const SITE_URL = "https://heyitsnami.com";
 const SITE_TITLE = "Nami — UI/UX Designer & Front-End Developer in Dublin";
 const SITE_DESCRIPTION =
   "Portfolio of Nami Enkhjargal, a Dublin-based UI/UX designer and front-end developer creating thoughtful, playful digital experiences.";
+
+// viewport-fit=cover lets the site use the whole screen on phones/tablets with
+// a notch or rounded corners — without it, iOS letterboxes the page with empty
+// bars when the device is turned sideways. Layouts pad with
+// env(safe-area-inset-*) so nothing ends up under the notch.
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
