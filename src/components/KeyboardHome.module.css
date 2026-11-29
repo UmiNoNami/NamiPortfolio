@@ -46,7 +46,7 @@
   .manifesto { top: 22%; left: max(4%, calc(env(safe-area-inset-left) + 8px)); }
   .micro { font-size: 8px; line-height: 1.8; }
   .location { top: 24%; left: auto; right: max(4%, calc(env(safe-area-inset-right) + 8px)); font-size: 8px; }
-  .scene { width: min(54vw, calc(80svh * 1.45)); height: 80svh; left: 54%; top: 57%; transform: translate(-50%, -50%); }
+  .scene { width: min(64vw, calc(100svh * 1.5)); height: 100svh; left: 54%; top: 56%; transform: translate(-50%, -50%); }
   .intro { left: max(4%, calc(env(safe-area-inset-left) + 8px)); bottom: max(14px, calc(env(safe-area-inset-bottom) + 6px)); }
   .intro h1 { font-size: clamp(32px, 12svh, 48px); margin-bottom: 10px; }
   .intro .micro { line-height: 1.9; }
