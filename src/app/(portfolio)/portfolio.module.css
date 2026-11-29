@@ -1,4 +1,4 @@
-.page { min-height: 100svh; padding: 38px 5vw 80px; background: #eae1d2; color: #191916; font-family: var(--font-dm), sans-serif; }
+.page { min-height: 100svh; padding: max(38px, calc(env(safe-area-inset-top) + 16px)) max(5vw, env(safe-area-inset-right)) max(80px, env(safe-area-inset-bottom)) max(5vw, env(safe-area-inset-left)); background: #eae1d2; color: #191916; font-family: var(--font-dm), sans-serif; }
 .header { display: flex; justify-content: space-between; gap: 24px; font-size: 15px; }
 .header nav { display: flex; flex-wrap: wrap; gap: 26px; }
 .header a:hover { color: #d74619; }
